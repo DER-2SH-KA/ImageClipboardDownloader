@@ -1,1 +1,1 @@
-mvn javafx:run && pause
+mvn javafx:run
