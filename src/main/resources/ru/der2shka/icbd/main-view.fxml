@@ -21,4 +21,12 @@
         <ImageView fx:id="imgViewImageFromClipboard" fitHeight="90" fitWidth="160"/>
     </VBox>
 
+    <VBox alignment="CENTER" spacing="10.0">
+        <HBox alignment="CENTER" spacing="10.0">
+            <Label text="Save to:"/>
+            <TextField fx:id="txtFieldSaveTo"/>
+        </HBox>
+        <Button fx:id="btnSaveImageByPath" text="Save" textAlignment="CENTER" onAction="#onSaveImage_clicked"/>
+    </VBox>
+
 </VBox>
