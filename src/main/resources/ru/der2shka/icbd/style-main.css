@@ -1,0 +1,10 @@
+.root {
+    -fx-background-color: #f0f0f0;
+}
+
+Button {
+    -fx-font-size: 14px;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-background-radius: 5;
+}

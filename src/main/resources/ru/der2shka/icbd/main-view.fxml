@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.der2shka.icbd.controller.MainViewController"
+      stylesheets="@style-main.css"
+      alignment="CENTER" spacing="10.0">
+    <!-- Welcome -->
+    <Label fx:id="lblWelcome" text="Welcome to ICBD!" textAlignment="CENTER" />
+
+    <!-- Give Image from clipboard and show them -->
+    <VBox alignment="CENTER" spacing="10.0">
+        <Button fx:id="btnGiveImageFromClipboard" text="Give Image from Clipboard" textAlignment="CENTER" onAction="#onGiveImageFromClipboard_clicked" />
+        <ImageView fx:id="imgViewImageFromClipboard" />
+    </VBox>
+
+</VBox>

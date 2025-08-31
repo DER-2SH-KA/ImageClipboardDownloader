@@ -1,6 +1,4 @@
-package ru.der2shka;
-
-import javafx.application.Application;
+package ru.der2shka.icbd;
 
 public class Main {
     private static final Launcher launcher = new Launcher();
